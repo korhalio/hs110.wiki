@@ -1,6 +1,6 @@
 # bootloader
 
-vendor bootloader does not work yet. the official instructions from tp-link are:
+bootloader from source does not work yet. the official instructions from tp-link are:
 ```
 cd build
 make PRODUCT_NAME=hs110v1_eu uboot_build
