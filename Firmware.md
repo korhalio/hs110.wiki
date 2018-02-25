@@ -5,6 +5,8 @@ vendor bootloader does not work yet. the official instructions from tp-link are:
 make PRODUCT_NAME=hs110v1_eu uboot_build
 ```
 
+but the resulting uboot fails to bring up DRAM so the timings are probably wrong.
+
 # kernel
 
 
