@@ -27,3 +27,20 @@ make menuconfig
 make -j10
 
 ```
+
+to flash stock openwrt kernel+userspace:
+
+```
+sudo tftpserve bin/targets/ar71xx/generic/lede-ar71xx-generic-tl-hs110-squashfs-sysupgrade.bin
+```
+in u-boot:
+```
+> erase 0x9f010000 0x9f3effff
+> tftpboot
+done
+Bytes transferred = 3276804 (320004 hex)
+> cp.b 0x81000000 0x9f010000 0x320004
+```
+note the last argument to cp.b should be the actual transferred image size
+
+
