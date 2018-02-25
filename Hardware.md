@@ -1,11 +1,12 @@
 # archon on tplink hs110
 
-![](board.jpg)
+[[https://github.com/korhalio/hs110/blob/master/img/board.jpg]]
 
 
 ### working with the prototype setup
 
-![](protosetup.jpg)
+[[https://github.com/korhalio/hs110/blob/master/img/protosetup.jpg]]
+
 
 for magnetics we use the [omega2 ethernet shield](https://github.com/OnionIoT/Onion-Hardware/blob/master/Schematics/Omega-Ethernet-Expansion.pdf)
 
