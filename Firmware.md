@@ -13,7 +13,7 @@ make ap121_config PRODUCT_NAME=hs110v1_eu  FLASH_SIZE=4
 make PRODUCT_NAME=hs110v1_eu FLASH_SIZE=4
 ```
 
-but the resulting uboot fails to bring up DRAM so the timings are probably wrong.
+but the resulting uboot fails to bring up DRAM so the official GPL release probably doesnt contain the correct timings.
 
 # kernel
 
