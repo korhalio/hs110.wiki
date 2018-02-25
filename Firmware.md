@@ -2,7 +2,15 @@
 
 vendor bootloader does not work yet. the official instructions from tp-link are:
 ```
+cd build
 make PRODUCT_NAME=hs110v1_eu uboot_build
+```
+which of course doesnt work. i tried this:
+
+```
+cd boot/u-boot
+make ap121_config PRODUCT_NAME=hs110v1_eu  FLASH_SIZE=4
+make PRODUCT_NAME=hs110v1_eu FLASH_SIZE=4
 ```
 
 but the resulting uboot fails to bring up DRAM so the timings are probably wrong.
